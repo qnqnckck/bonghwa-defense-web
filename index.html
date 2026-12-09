@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>봉화디펜스</title>
+  <style>
+    html,body { margin:0; width:100%; height:100%; overflow:hidden; background:#fff; }
+    #game { position:fixed; inset:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+    canvas { display:block; width:100%; height:100%; outline:none; touch-action:none; }
+    #startup { position:fixed; inset:0; display:grid; place-items:center; background:#fff; }
+    #startup[hidden] { display:none; }
+    #startup img { width:100%; height:100%; object-fit:contain; }
+    #error { position:absolute; margin:1.5rem; max-width:32rem; padding:1rem; color:#263b3a; background:#fff; font:1rem/1.6 system-ui,sans-serif; text-align:center; }
+    #error[hidden] { display:none; }
+  </style>
+</head>
+<body>
+  <div id="game"><canvas id="canvas" tabindex="0" aria-label="봉화디펜스 게임 화면"></canvas></div>
+  <div id="startup"><img src="./labhub-startup.png" alt="LABHUB"><p id="error" role="alert" hidden></p></div>
+  <script src="./beacon.js"></script>
+  <script type="module" src="./onestore.mjs"></script>
+</body>
+</html>
